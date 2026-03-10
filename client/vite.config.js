@@ -1,13 +1,13 @@
-import {defineConfig} from 'vite';
+import { defineConfig } from "vite";
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  envDir: '../',
+  envDir: "../",
   server: {
-    allowedHosts: ["encourage-priest-acknowledge-img.trycloudflare.com"],
+    allowedHosts: ["javascript-florida-acres-walt.trycloudflare.com"],
     proxy: {
-      '/api': {
-        target: 'http://localhost:3001',
+      "/api": {
+        target: "http://localhost:3001",
         changeOrigin: true,
         secure: false,
         ws: true,

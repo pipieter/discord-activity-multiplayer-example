@@ -1,4 +1,13 @@
-const url = "http://localhost:5000";
+let url;
+
+// Check if currently being hosted in discord as a discord activity
+// If so, we have to use the local /server proxy, as set-up by discord
+// (see the README on how to do this)
+if (location.host.includes(".discordsays.com")) {
+  url = "/server";
+} else {
+  url = "https://sandy-depend-vote-orlando.trycloudflare.com";
+}
 const socket = new WebSocket(url);
 
 socket.onmessage = function (event) {
