@@ -1,3 +1,5 @@
+const BACKEND_URL = "https://backend-placeholder.trycloudflare.com";
+
 let url;
 
 // Check if currently being hosted in discord as a discord activity
@@ -7,7 +9,7 @@ if (location.host.includes(".discordsays.com")) {
   url = "/server";
 } else {
   // This is the URL to the backend server
-  url = "https://sandy-depend-vote-orlando.trycloudflare.com";
+  url = BACKEND_URL;
 }
 const socket = new WebSocket(url);
 
