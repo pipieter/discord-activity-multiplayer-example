@@ -6,6 +6,7 @@ let url;
 if (location.host.includes(".discordsays.com")) {
   url = "/server";
 } else {
+  // This is the URL to the backend server
   url = "https://sandy-depend-vote-orlando.trycloudflare.com";
 }
 const socket = new WebSocket(url);

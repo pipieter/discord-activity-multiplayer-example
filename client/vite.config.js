@@ -4,6 +4,7 @@ import { defineConfig } from "vite";
 export default defineConfig({
   envDir: "../",
   server: {
+    // Make sure that the URL of the frontend server is 
     allowedHosts: ["javascript-florida-acres-walt.trycloudflare.com"],
     proxy: {
       "/api": {
