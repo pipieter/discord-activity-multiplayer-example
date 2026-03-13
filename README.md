@@ -41,12 +41,7 @@ Two URLs need to be generated, one for port 5000 (the backend) and port 5173 (th
 
 ### Adapting the frontend
 
-Now that we have our two URLs for the frontend and backend, https://frontend-placeholder.trycloudflare.com and https://backend-placeholder.trycloudflare.com respectively, we can properly set-up the frontend so it knows who to communicate with. At two different places these need to be inserted.
-
-- In ./client/vite.config.js, the variable `FRONTEND_URL` needs to be adapted so it has the frontend URL.
-- In ./client/main.js, the variable `BACKEND_URL` needs to be adapted so it has the backend URL.
-
-The frontend will automatically restart itself because of Vite.
+Now that we have our two URLs for the frontend and backend, we can properly set-up the frontend so it knows who to communicate with. In ./client/main.js, the variable `BACKEND_URL` needs to be adapted so it has the new backend URL. In a proper project, an env file should be used.
 
 ### Discord activity integration
 
